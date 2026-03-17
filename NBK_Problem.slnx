@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="NBK_Problem01/NBK_Problem01.vcxproj" Id="573ae96f-6bc1-4212-9878-24cef87c56fa" />
+</Solution>
